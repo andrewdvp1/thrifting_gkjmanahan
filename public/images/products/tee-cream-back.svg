@@ -1,0 +1,10 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 1000' width='800' height='1000'>
+                <rect width='800' height='1000' fill='#F3F4F6'/>
+                <circle cx='400' cy='500' r='340' fill='#FFFFFF' opacity='0.7'/>
+                
+            <path d='M290 165 L105 265 L175 395 L255 345 L255 835 L545 835 L545 345 L625 395 L695 265 L510 165 Q400 225 290 165 Z' fill='#EAE5D9' stroke='#C7BFA9' stroke-width='6' stroke-linejoin='round'/>
+            <path d='M300 165 Q400 235 500 165' fill='none' stroke='#C7BFA9' stroke-width='8'/>
+            <text x='400' y='285' text-anchor='middle' fill='#166534' font-family='sans-serif' font-weight='700' font-size='18' opacity='0.75'>BACK VIEW · ARCHIVE</text><line x1='240' y1='215' x2='560' y2='215' stroke='#C7BFA9' stroke-width='3' stroke-dasharray='8 6' opacity='0.5'/>
+        
+                <text x='40' y='960' fill='#6B7280' font-family='monospace' font-size='16'>USDA MANAHAN · BACK ARCHIVE</text>
+            </svg>

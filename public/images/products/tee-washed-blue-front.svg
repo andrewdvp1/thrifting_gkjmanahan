@@ -1,0 +1,10 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 1000' width='800' height='1000'>
+                <rect width='800' height='1000' fill='#F3F4F6'/>
+                <circle cx='400' cy='500' r='340' fill='#FFFFFF' opacity='0.7'/>
+                
+            <path d='M290 165 L105 265 L175 395 L255 345 L255 835 L545 835 L545 345 L625 395 L695 265 L510 165 Q400 225 290 165 Z' fill='#334E68' stroke='#1E3A5F' stroke-width='6' stroke-linejoin='round'/>
+            <path d='M300 165 Q400 235 500 165' fill='none' stroke='#1E3A5F' stroke-width='8'/>
+            <rect x='305' y='300' width='190' height='120' rx='8' fill='none' stroke='#F3F4F6' stroke-width='3' opacity='0.6'/><text x='400' y='355' text-anchor='middle' fill='#F3F4F6' font-family='sans-serif' font-weight='800' font-size='22' letter-spacing='2'>FRUIT OF THE LOOM</text><text x='400' y='390' text-anchor='middle' fill='#F3F4F6' font-family='monospace' font-size='13' opacity='0.9'>UNIVERSITY ARCHIVE</text>
+        
+                <text x='40' y='960' fill='#6B7280' font-family='monospace' font-size='16'>USDA MANAHAN · FRONT ARCHIVE</text>
+            </svg>

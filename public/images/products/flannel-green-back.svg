@@ -1,0 +1,11 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 1000' width='800' height='1000'>
+                <rect width='800' height='1000' fill='#F3F4F6'/>
+                <circle cx='400' cy='500' r='340' fill='#FFFFFF' opacity='0.7'/>
+                
+            <defs><pattern id='plaid' width='48' height='48' patternUnits='userSpaceOnUse'><rect width='48' height='48' fill='#14532D'/><line x1='0' y1='16' x2='48' y2='16' stroke='#BBF7D0' stroke-width='4' opacity='0.35'/><line x1='16' y1='0' x2='16' y2='48' stroke='#BBF7D0' stroke-width='4' opacity='0.35'/><line x1='0' y1='38' x2='48' y2='38' stroke='#052E16' stroke-width='6' opacity='0.45'/><line x1='38' y1='0' x2='38' y2='48' stroke='#052E16' stroke-width='6' opacity='0.45'/></pattern></defs>
+            <path d='M295 160 L110 255 L85 620 L175 635 L235 360 L240 835 L560 835 L565 360 L625 635 L715 620 L690 255 L505 160 L400 215 Z' fill='url(#plaid)' stroke='#052E16' stroke-width='6' stroke-linejoin='round'/>
+            <path d='M295 160 L355 235 L400 205 L445 235 L505 160' fill='url(#plaid)' stroke='#052E16' stroke-width='5'/>
+            <line x1='240' y1='285' x2='560' y2='285' stroke='#052E16' stroke-width='4'/><text x='400' y='390' text-anchor='middle' fill='#BBF7D0' font-family='sans-serif' font-weight='800' font-size='20' opacity='0.8'>BACK YOKE DETAIL</text>
+        
+                <text x='40' y='960' fill='#6B7280' font-family='monospace' font-size='16'>USDA MANAHAN · BACK ARCHIVE</text>
+            </svg>

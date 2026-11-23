@@ -1,0 +1,12 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 1000' width='800' height='1000'>
+                <rect width='800' height='1000' fill='#F3F4F6'/>
+                <circle cx='400' cy='500' r='340' fill='#FFFFFF' opacity='0.7'/>
+                
+        <path d='M295 170 L110 265 L85 635 L175 645 L235 375 L240 835 L560 835 L565 375 L625 645 L715 635 L690 265 L505 170 Q400 225 295 170 Z' fill='#1E293B' stroke='#0F172A' stroke-width='6' stroke-linejoin='round'/>
+        <path d='M280 185 Q400 65 520 185 Q460 245 400 245 Q340 245 280 185 Z' fill='#1E293B' stroke='#0F172A' stroke-width='6'/>
+        <rect x='240' y='780' width='320' height='55' fill='#1E293B' stroke='#0F172A' stroke-width='5'/>
+        <path d='M285 615 L515 615 L535 760 L265 760 Z' fill='none' stroke='#0F172A' stroke-width='5'/>
+        <text x='400' y='370' text-anchor='middle' fill='#F8FAFC' font-family='sans-serif' font-weight='800' font-size='28' letter-spacing='3'>NIKE VINTAGE</text><text x='400' y='406' text-anchor='middle' fill='#F8FAFC' font-family='monospace' font-size='14' opacity='0.85'>CENTER SWOOSH</text>
+    
+                <text x='40' y='960' fill='#6B7280' font-family='monospace' font-size='16'>USDA MANAHAN · FRONT ARCHIVE</text>
+            </svg>
